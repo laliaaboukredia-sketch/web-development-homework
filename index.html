@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umaï-Mi – cookies faits maison à Alger</title>
+<meta name="description" content="Cookies faits maison à Alger. Choisissez vos parfums, préparez votre boîte et commandez 24 h à l'avance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#accueil">Umaï-mi's</a>
+  <nav><a href="#menu">Nos cookies</a><a href="#commande">Commander</a><a href="#infos">Infos</a></nav>
+  <a class="boxbtn" href="#commande">Ma boîte <b id="count">0</b></a>
+</header>
+<main>
+  <section class="hero" id="accueil">
+    <div>
+      <h1>Cookies faits maison, épais et tendres au centre.</h1>
+      <p>Préparés à Alger sur commande. Composez votre boîte parmi 12 parfums, puis choisissez la livraison ou le retrait.</p>
+      <a class="btn" href="#menu">Choisir mes parfums</a>
+    </div>
+    <div class="hero-3d" id="heroStage" aria-hidden="true"></div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>Nos cookies</h2>
+    <p class="hint">Faites glisser le plateau ou touchez un cookie pour le choisir.</p>
+    <div class="stage" id="stage" tabindex="0" aria-label="Plateau de cookies. Flèches gauche et droite pour changer de parfum.">
+      <button class="arrow l" id="prev" type="button" aria-label="Cookie précédent">‹</button>
+      <div class="ring" id="ring"></div>
+      <button class="arrow r" id="next" type="button" aria-label="Cookie suivant">›</button>
+    </div>
+    <div class="detail" aria-live="polite">
+      <figure class="card" id="card"><div class="glare"></div></figure>
+      <div class="dtxt">
+      <div><h3 id="dName"></h3><p id="dIng"></p></div>
+      <p class="price" id="dPrice"></p>
+      <div class="dact">
+        <span class="stp"><button type="button" id="qm" aria-label="Moins">−</button><b id="q">1</b><button type="button" id="qp" aria-label="Plus">+</button></span>
+        <button class="btn" type="button" id="add">Ajouter à ma boîte</button>
+        <span id="addmsg" role="status"></span>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="commande">
+    <h2>Commander</h2>
+    <ol class="steps">
+      <li>Envoyez un message au moins 24 h à l'avance.</li>
+      <li>Précisez le nombre de cookies et les parfums.</li>
+      <li>Choisissez la livraison ou le retrait.</li>
+      <li>Confirmez votre commande la veille.</li>
+      <li>Vous êtes appelé le lendemain pour la livraison.</li>
+    </ol>
+    <div class="grid">
+      <div class="panel">
+        <h3>Ma boîte</h3>
+        <p id="empty">Votre boîte est vide. <a href="#menu">Choisissez vos cookies.</a></p>
+        <ul class="blist" id="blist"></ul>
+        <p class="tot" id="tot" hidden><span>Total</span><b id="totv"></b></p>
+      </div>
+      <form id="form" class="panel" novalidate>
+        <h3>Vos informations</h3>
+        <label for="name">Nom et prénom</label>
+        <input id="name" autocomplete="name">
+        <label for="tel">Téléphone</label>
+        <input id="tel" type="tel" autocomplete="tel" placeholder="0555 12 34 56">
+        <fieldset class="seg"><legend>Réception</legend>
+          <label><input type="radio" name="mode" value="livraison" checked> Livraison à Alger</label>
+          <label><input type="radio" name="mode" value="retrait"> Retrait</label>
+        </fieldset>
+        <div id="addrw"><label for="addr">Adresse de livraison</label><textarea id="addr" rows="2"></textarea></div>
+        <label for="date">Date souhaitée (24 h à l'avance minimum)</label>
+        <input id="date" type="date">
+        <label for="note">Remarque (facultatif)</label>
+        <input id="note">
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn" type="submit">Préparer mon message</button>
+      </form>
+    </div>
+    <div class="panel done" id="done" hidden>
+      <h3>Votre commande est prête à être envoyée</h3>
+      <p>Ce site est un prototype : rien n'a été envoyé. Copiez le message ci-dessous et envoyez-le en message privé à @umaimi.dz.</p>
+      <pre id="msg"></pre>
+      <button class="btn" type="button" id="copy">Copier le message</button>
+      <a class="btn alt" href="https://www.instagram.com/umaimi.dz/" target="_blank" rel="noopener">Ouvrir Instagram</a>
+      <button class="link" type="button" id="back">Modifier ma commande</button>
+      <span id="copied" role="status"></span>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div><h3>Horaires</h3><p>Tous les jours, de 10 h à 19 h.</p></div>
+    <div><h3>Livraison</h3><p>Disponible à Alger. Commande par message privé, 24 h à l'avance.</p></div>
+    <div><h3>Nous suivre</h3><p><a href="https://www.instagram.com/umaimi.dz/" target="_blank" rel="noopener">Instagram @umaimi.dz</a><br><a href="https://www.tiktok.com/@umaimi.dz" target="_blank" rel="noopener">TikTok @umaimi.dz</a></p></div>
+  </section>
+</main>
+<footer>All rights reserved 2026.</footer>
+<script src="images.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
