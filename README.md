@@ -4,7 +4,7 @@
 Mini-project for the **Web Development** module .
 Subject: *Design and Development of a Web Prototype*.
 
-**Live demo (GitHub Pages):** `https://laliaaboukredia-sketch.github.io/web-development-homework/`
+**Live demo (GitHub Pages):** [`https://laliaaboukredia-sketch.github.io/web-development-homework/`](https://laliaaboukredia-sketch.github.io/web-development-homework/).
 **Design document:** submitted separately (idea, actors, functional requirements, use case diagram). The diagram is also in [`docs/`](docs/).
 
 ## What is this website?
